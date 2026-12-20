@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://seongnamprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:7a375b23ee1fe647998fdf8cd7921f0d3065af8f124a2ca427df29bf55e679be:ubzIveTGtsxhBV8rQHuYmA==
